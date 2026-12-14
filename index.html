@@ -43,6 +43,8 @@ footer a,figcaption a{color:var(--ink)}
 @media(max-width:850px){.hero,.features{grid-template-columns:1fr;gap:28px}.hero{padding-block:44px}.intro{max-width:580px}.features{padding-block:40px}.actions{margin-top:20px}.links{gap:16px}nav{height:70px}.frame{border-radius:14px}.frame img{border-radius:7px 7px 0 0}figcaption{gap:8px;flex-wrap:wrap}footer{gap:16px}}
 @media(max-width:500px){.links a:first-child{display:none}.actions{gap:16px;font-size:14px}.download{padding:13px;font-size:15px;gap:8px}h1{font-size:13.6vw}small{font-size:13px}}
 </style>
+<link rel="stylesheet" href="demo.css">
+<script defer src="demo.js"></script>
 </head>
 <body>
 <nav aria-label="Main"><div class="brand"><svg aria-hidden="true" width="25" height="32" viewBox="0 0 26 32" stroke="currentColor" stroke-linecap="round" stroke-width="3"><path d="M2 3h14M2 13h21M2 18h21"/><path stroke="var(--ink)" d="M2 8h18"/><path opacity=".6" d="M2 23h18M2 28h13"/></svg>Dora</div>
@@ -53,8 +55,15 @@ footer a,figcaption a{color:var(--ink)}
 <div class="actions"><a class="download" href="https://dora-planner-phillip.pdlroy.chatgpt.site/downloads/Dora-0.8.0.dmg" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download Mac preview</a><a href="https://dora-planner-phillip.pdlroy.chatgpt.site/capture">Quick Capture ↗</a></div>
 <small>Early access · <a href="https://dora-planner-phillip.pdlroy.chatgpt.site/updates/Dora-0.8.0.html" aria-label="What’s new in Dora 0.8.0">v0.8.0 ↗</a> · macOS 14+ · Apple silicon &amp; Intel</small>
 <p class="terms"><strong>Coming at launch</strong><br>One 14-day trial across Mac, web and Quick Capture with the same iCloud account. Then €14.99 once, with no automatic charge. This preview doesn’t start your trial.</p></div></section>
-<figure><a class="frame" href="planner-light.png" aria-label="View full-size planner screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="planner-dark.png"><img src="planner-light.png" width="1420" height="840" alt="Dora on Mac with seven days, three completed tasks, project labels and a Someday list."></picture></a>
-<figcaption>Dora for Mac · Sample week<a href="planner-dark.png">See dark mode ↗</a></figcaption></figure>
+<figure class="demo" aria-label="Dora 0.8.0 task demo">
+<div class="demo-bar"><span>Move a task between days</span><button hidden type="button"><svg aria-hidden="true" viewBox="0 0 14 14"><path/></svg>Play demo</button></div>
+<div class="frame"><div class="viewport"><div class="board">
+<picture class="base"><source media="(prefers-color-scheme: dark)" srcset="planner-dark.png?v=080"><img src="planner-light.png?v=080" width="1420" height="840" alt="Dora 0.8.0 for Mac with a sample week. Long run moves from Wednesday to Thursday and is marked complete."></picture><picture class="layer moved"><source media="(prefers-color-scheme: dark)" srcset="moved-dark.png?v=080"><img src="moved-light.png?v=080" width="1420" height="840" alt=""></picture><picture class="layer done"><source media="(prefers-color-scheme: dark)" srcset="done-dark.png?v=080"><img src="done-light.png?v=080" width="1420" height="840" alt=""></picture>
+<div class="motion"><picture class="lift"><source media="(prefers-color-scheme: dark)" srcset="planner-dark.png?v=080"><img src="planner-light.png?v=080" width="1420" height="840" alt=""></picture></div>
+<div class="pulse"></div>
+<svg class="pointer" aria-hidden="true" viewBox="0 0 23 29"><path d="M2 2L21 16L13 17L17 25L12 27L8 19L2 25Z" stroke="white" fill="#222" stroke-width="2" stroke-linejoin="round"/></svg>
+</div></div></div>
+<figcaption>Dora 0.8.0 for Mac · Sample week<div><a href="planner-light.png?v=080">Light ↗</a> &nbsp; <a href="planner-dark.png?v=080">Dark ↗</a></div></figcaption></figure>
 <section id="features" class="features" aria-label="Features">
 <article><h2>Plan by day.</h2><p>Give each task a date or move it with a drag. Switch to Month to see what’s coming, or open Projects to focus on one piece of work.</p></article>
 <article><h2>Keep the details.</h2><p>Paste a screenshot into a task, add a list, or type / to format a note. Away from your Mac? Send an idea to Someday with Quick Capture.</p></article>
